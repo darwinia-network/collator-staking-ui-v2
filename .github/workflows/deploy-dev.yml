@@ -25,6 +25,7 @@ jobs:
           pnpm run build
 
       - uses: darwinia-network/devops/actions/smart-vercel@main
+        if: github.actor != 'dependabot[bot]'
         name: Deploy to Vercel
         id: vercel
         with:
@@ -39,6 +40,7 @@ jobs:
           enable_notify_slack: false
 
       - name: Notify Slack
+        if: github.actor != 'dependabot[bot]'
         uses: rtCamp/action-slack-notify@v2
         continue-on-error: true
         env:
