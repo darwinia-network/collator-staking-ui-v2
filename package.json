@@ -56,7 +56,8 @@
     "sonner": "^1.5.0",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.59.3",
-    "vite": "^6.4.5"
+    "vite": "^6.4.5",
+    "terser": "5.51.3"
   },
   "pnpm": {
     "overrides": {
@@ -86,7 +87,8 @@
       "ws@7": "7.5.11",
       "ws@8": "8.21.0",
       "yaml": "^2.8.3",
-      "zod": "4.6.6"
+      "zod": "4.6.6",
+      "terser": "5.51.3"
     },
     "patchedDependencies": {
       "@coinbase/cdp-sdk@1.49.2": "patches/@coinbase__cdp-sdk@1.49.2.patch"
