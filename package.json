@@ -86,7 +86,8 @@
       "ws@7": "7.5.11",
       "ws@8": "8.21.0",
       "yaml": "^2.8.3",
-      "zod": "4.6.6"
+      "zod": "4.6.6",
+      "es-toolkit": "1.53.1"
     },
     "patchedDependencies": {
       "@coinbase/cdp-sdk@1.49.2": "patches/@coinbase__cdp-sdk@1.49.2.patch"
