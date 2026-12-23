@@ -3,6 +3,10 @@ name: Deploy develop
 on:
   pull_request:
 
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   deploy:
     name: Deploy
